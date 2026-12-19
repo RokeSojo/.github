@@ -18,11 +18,29 @@
 </h2>
 <a href="https://github.com/RokeSojo/RokeDesk"><img align="right" width="42%" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk/main/images/overview.png" alt="RokeDesk showing storage across four example drives"></a>
 
-Need another 10 GB for a game? Pick a drive and set a space goal. RokeDesk shows you which files could get you there and explains why it picked each one.
+Set a space goal for a download. **Smart review** suggests older files and leftover app folders, explains each choice and offers a replacement if you skip one.
 
-Review old installers, archives and leftover app folders. Keep what you use and put the rest on hold before you decide what to delete.
+See which folders grew since your last scan, or check whether moving a game would free enough space. You choose what goes on hold and what gets deleted.
 
 **[Get RokeDesk for Windows](https://github.com/RokeSojo/RokeDesk/releases/latest)**<br>
 [User guide](https://github.com/RokeSojo/RokeDesk/blob/main/GUIDE.md) &nbsp; · &nbsp; [Report an issue](https://github.com/RokeSojo/RokeDesk/issues/new)
+
+<br clear="both">
+
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RokeSojo/RokeDesk-X/main/images/mark-white.png">
+    <img alt="" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk-X/main/images/mark-black.png" width="24" align="absmiddle">
+  </picture>
+  &nbsp;RokeDesk X
+</h2>
+<a href="https://github.com/RokeSojo/RokeDesk-X"><img align="right" width="42%" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk-X/main/images/brain.png" alt="RokeDesk X showing the PC Brain map and live app activity"></a>
+
+Explore a live map of your PC with **PC Brain**. Zoom into folders, locate large files and see which apps are writing to disk.
+
+Find exact duplicates by comparing file contents, review caches by risk and choose which apps launch with Windows.
+
+**[Get RokeDesk X for Windows](https://github.com/RokeSojo/RokeDesk-X/releases/latest)**<br>
+[User guide](https://github.com/RokeSojo/RokeDesk-X/blob/main/GUIDE.md) &nbsp; · &nbsp; [Report an issue](https://github.com/RokeSojo/RokeDesk-X/issues/new)
 
 <br clear="both">
