@@ -16,11 +16,11 @@
   </picture>
   &nbsp;RokeDesk
 </h2>
-<a href="https://github.com/RokeSojo/RokeDesk"><img align="right" width="42%" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk/v1.1.1/images/overview.png" alt="RokeDesk v1.1.1 showing a 10 GB space goal and four sample drives"></a>
+<a href="https://github.com/RokeSojo/RokeDesk"><img align="right" width="42%" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk/v1.1.2/images/overview.png" alt="RokeDesk v1.1.2 showing a 10 GB space goal and four sample drives"></a>
 
 Set a space goal for a download. **Smart review** suggests older files and leftover app folders, explains each choice and offers a replacement if you skip one.
 
-See which folders grew since your last scan, or check whether moving a game would free enough space. You choose what goes on hold and what gets deleted.
+Open **Folder growth** to see files added or changed since yesterday. Compare scans to track free space, or check whether moving a game would make enough room.
 
 **[Get RokeDesk for Windows](https://github.com/RokeSojo/RokeDesk/releases/latest)**<br>
 [User guide](https://github.com/RokeSojo/RokeDesk/blob/main/GUIDE.md) &nbsp; · &nbsp; [Report an issue](https://github.com/RokeSojo/RokeDesk/issues/new)
