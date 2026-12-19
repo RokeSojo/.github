@@ -16,7 +16,7 @@
   </picture>
   &nbsp;RokeDesk
 </h2>
-<a href="https://github.com/RokeSojo/RokeDesk"><img align="right" width="42%" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk/main/images/overview.png" alt="RokeDesk showing storage across four example drives"></a>
+<a href="https://github.com/RokeSojo/RokeDesk"><img align="right" width="42%" src="https://raw.githubusercontent.com/RokeSojo/RokeDesk/v1.1.1/images/overview.png" alt="RokeDesk v1.1.1 showing a 10 GB space goal and four sample drives"></a>
 
 Set a space goal for a download. **Smart review** suggests older files and leftover app folders, explains each choice and offers a replacement if you skip one.
 
